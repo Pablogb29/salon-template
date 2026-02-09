@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Playfair_Display } from "next/font/google";
-import ChatbotWidget from "@/components/ChatbotWidget";
+import ChatWidgetAI from "@/components/ChatWidgetAI";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -109,7 +109,7 @@ export default function RootLayout({
       </head>
       <body className="antialiased overflow-x-hidden">
         {children}
-        <ChatbotWidget />
+        <ChatWidgetAI />
       </body>
     </html>
   );
